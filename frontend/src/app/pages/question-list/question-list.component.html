@@ -1,0 +1,18 @@
+<button (click)="add()">เพิ่มข้อสอบ</button>
+
+<div *ngFor="let q of questions">
+<h3>
+{{q.no}}. {{q.title}}
+<button (click)="remove(q.id)">
+ลบ
+</button>
+</h3>
+
+<div *ngFor="let c of q.choices">
+<label>
+<input type='radio'/>
+{{c}}
+</label>
+</div>
+<hr>
+</div>
